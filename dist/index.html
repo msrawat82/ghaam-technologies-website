@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d1f">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Ghaam Technologies LLP designs study resources and assessment tools, builds web and mobile apps, and puts AI and automation to work on everyday tasks.">
+<title>Ghaam Technologies LLP | EdTech, software and AI</title>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ghaam Technologies LLP">
+<meta property="og:title" content="Practical technology for learning and work">
+<meta property="og:description" content="Study resources, apps and AI tools, shaped around what learners, educators and teams need to get done.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="favicon.ico?v=20261203" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/ghaam-favicon-20261203.png">
+<link rel="icon" type="image/svg+xml" href="assets/ghaam-favicon-20261203.svg">
+<link rel="apple-touch-icon" href="assets/ghaam-apple-touch-icon-20261203.png">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Icon sprite (used by the hub tiles, chapters and cards) -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/><path d="M9 8h6"/></symbol>
+    <symbol id="i-assess" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="m9 13 2.2 2.2L15.5 11"/><path d="M9 18h6"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="i-flow" viewBox="0 0 24 24"><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="6" r="2.6"/><circle cx="18" cy="18" r="2.6"/><path d="m8.3 10.8 7.4-3.6"/><path d="m8.3 13.2 7.4 3.6"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m11 3 1.9 5.4L18 10.3l-5.1 1.9L11 17.5l-1.9-5.3L4 10.3l5.1-1.9z"/><path d="m19 15 .8 2.2 2.2.8-2.2.8L19 21l-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+    <symbol id="g-mark" viewBox="-3 -3 147 147"><path d="M72.662 139.816 C63.456 140.389 54.081 139.036 45.476 135.713 C38.359 132.964 31.769 128.868 25.966 123.938 C20.335 119.152 15.447 113.581 11.355 107.373 C6.964 100.711 3.492 93.314 1.638 85.61 C-2.44 68.66 1.318 50.213 10.452 35.267 C18.184 22.613 29.771 12.469 43.245 6.301 C51.117 2.696 59.632 0.45 68.268 0.061 C77.368 -0.348 86.601 1.305 95.053 4.604 C102.106 7.355 108.617 11.254 114.458 16.476 C117.499 19.195 120.358 22.274 120.668 26.01 C120.977 29.72 118.768 34.078 115.168 35.906 C113.071 36.971 110.5 37.176 108.367 36.482 C106.548 35.891 105.047 34.646 103.565 33.375 C100.83 31.03 98.163 28.601 95.193 26.584 C88.194 21.834 79.51 19.372 70.98 19.309 C55.05 19.191 39.661 27.444 29.982 40.124 C25.131 46.481 21.713 53.952 20.279 61.781 C18.635 70.752 19.596 80.195 22.998 88.645 C25.804 95.621 30.277 101.917 35.718 107.19 C41.244 112.546 47.77 116.845 55.006 119.251 C63.706 122.144 73.432 122.303 82.272 119.763 C89.677 117.638 96.459 113.619 102.237 108.471 C107.845 103.474 112.507 97.413 115.805 90.785 C116.689 89.01 117.476 87.194 118.401 85.189 C118.836 84.249 119.302 83.269 119.395 82.474 C119.449 82.01 119.376 81.61 119.114 81.345 C118.905 81.132 118.573 81.007 118.216 80.911 C116.108 80.344 113.15 80.777 110.425 80.927 C107.906 81.067 105.586 80.964 103.215 80.907 C100.604 80.843 97.928 80.834 95.201 80.92 C92.662 81 90.08 81.162 87.818 80.299 C84.269 78.944 81.515 75.066 81.505 71.231 C81.495 67.19 84.528 63.196 88.335 61.908 C90.651 61.125 93.255 61.343 95.792 61.426 C98.256 61.509 100.655 61.464 103.063 61.435 C108.363 61.37 113.7 61.378 119.068 61.434 C121.752 61.461 124.444 61.502 127.075 61.413 C129.423 61.335 131.724 61.154 134.126 61.63 C136.147 62.03 138.24 62.894 139.542 64.325 C140.887 65.802 141.387 67.884 141.602 69.952 C142.075 74.48 141.183 78.944 139.931 83.303 C135.689 98.07 127.308 111.646 115.766 121.722 C103.821 132.151 88.492 138.831 72.662 139.816 Z"/></symbol>
+    <symbol id="g-sun" viewBox="-3 -3 147 147"><path d="M71.799 115.208 C64.228 115.674 56.439 113.905 49.702 110.375 C44.182 107.48 39.367 103.405 35.335 98.599 C31.138 93.599 27.789 87.811 26.139 81.577 C24.176 74.159 24.62 66.109 26.942 58.72 C30.754 46.589 39.63 36.238 50.975 30.487 C57.618 27.122 65.106 25.332 72.48 25.826 C79.341 26.286 86.103 28.721 91.875 32.546 C97.219 36.088 101.716 40.823 105.128 46.192 C106.865 48.925 108.322 51.822 109.513 55.043 C109.857 55.969 110.177 56.919 109.807 57.347 C109.426 57.789 108.301 57.668 107.233 57.614 C104.828 57.492 102.701 57.709 100.549 57.729 C96.335 57.772 92.028 57.063 87.846 58.022 C84.684 58.746 81.595 60.423 79.595 62.91 C75.341 68.202 76.039 77.161 81.023 81.631 C83.671 84.005 87.53 85.113 91.204 85.471 C95.593 85.897 99.716 85.254 104.188 85.289 C106.424 85.308 108.747 85.494 110.756 85.574 C111.316 85.596 111.852 85.609 111.913 86.005 C111.949 86.248 111.807 86.636 111.647 87.007 C111.342 87.707 110.973 88.345 110.602 88.972 C108.939 91.783 107.241 94.389 105.294 96.835 C97.212 106.99 84.828 114.407 71.799 115.208 Z"/></symbol>
+    <linearGradient id="g-face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#eef0f5"/><stop offset="1" stop-color="#c9cfdc"/></linearGradient>
+    <linearGradient id="g-sunfill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffa21f"/><stop offset="1" stop-color="#f07f00"/></linearGradient>
+    <linearGradient id="gm-graph" x1="0" y1="0" x2=".7" y2="1"><stop offset="0" stop-color="#3a4359"/><stop offset=".5" stop-color="#232a3b"/><stop offset="1" stop-color="#161b27"/></linearGradient>
+    <linearGradient id="sm-brand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff9a1f"/><stop offset="1" stop-color="#f07f00"/></linearGradient>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m6 13 6 6 6-6"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header" id="top">
+  <div class="shell nav-shell">
+    <a class="brand" href="#top" aria-label="Ghaam Technologies home"><img src="assets/ghaam-logo-light.svg" alt="" width="150" height="49"></a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+    <nav id="primary-nav" aria-label="Main navigation">
+      <a href="#story" data-chapter="1">Education</a>
+      <a href="#story" data-chapter="3">Software &amp; AI</a>
+      <a href="#previews">Previews</a>
+      <a href="#process">How we work</a>
+      <a href="#about">About</a>
+      <a class="nav-contact" href="#contact">Enquiries <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ============ SCROLL STORY: the Ghaam hub ============ -->
+  <div class="story" id="story">
+    <div class="story-stage">
+      <div class="stage-bg" aria-hidden="true"><div class="stage-grid"></div><div class="hub-glow"></div><div class="stage-vignette"></div></div>
+      <div class="hub-layer" aria-hidden="true"></div>
+
+      <div class="chapters">
+        <article class="chapter chapter-hero" data-label="Home">
+          <p class="eyebrow">EdTech · Software · AI</p>
+          <h1>Practical technology for <span class="grad">learning and work.</span></h1>
+          <p class="lede">Study resources, apps and AI tools, shaped around what learners, educators and teams need to get done.</p>
+          <div class="cta-row">
+            <a class="link-cta" href="#story" data-chapter="1">Explore what we do <svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></a>
+            <button type="button" class="button button-saffron" data-open-brief>Start a project</button>
+          </div>
+        </article>
+
+        <article class="chapter" data-tile="0" data-label="Study resources" data-topic="Education technology">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-book"/></svg>
+          <p class="eyebrow"><span>Education technology</span><b>01 / 06</b></p>
+          <h2>Study resources that keep learners going.</h2>
+          <p class="lede">Notes, practice sets and revision material, organised by topic and easy to use on any screen.</p>
+          <ul class="points"><li>Topic-wise notes and revision guides</li><li>Practice questions with worked answers</li><li>Readable on phone, tablet and desktop</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss study resources <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="chapter" data-tile="1" data-label="Learning tools" data-topic="Education technology">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-assess"/></svg>
+          <p class="eyebrow"><span>Education technology</span><b>02 / 06</b></p>
+          <h2>Practice and assessment, made visible.</h2>
+          <p class="lede">Quizzes and tests that give learners instant feedback, and give educators a clear view of progress.</p>
+          <ul class="points"><li>Quizzes with explained answers</li><li>Progress views for educators</li><li>Reusable question banks</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss assessment tools <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="chapter" data-tile="2" data-label="Web apps" data-topic="Software and AI products">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-code"/></svg>
+          <p class="eyebrow"><span>Software &amp; AI products</span><b>03 / 06</b></p>
+          <h2>Web apps built around your work.</h2>
+          <p class="lede">From a first clickable prototype to software your team opens every day, shaped around how you already work.</p>
+          <ul class="points"><li>Portals, dashboards and internal tools</li><li>Prototype first, then build in stages</li><li>Designed to be easy to learn</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss a web app <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="chapter" data-tile="3" data-label="Mobile apps" data-topic="Software and AI products">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          <p class="eyebrow"><span>Software &amp; AI products</span><b>04 / 06</b></p>
+          <h2>Mobile apps for everyday tasks.</h2>
+          <p class="lede">Apps for Android and iPhone that put learning and routine work in people’s pockets.</p>
+          <ul class="points"><li>Android and iPhone</li><li>Simple, thumb-friendly design</li><li>Connected to your web tools</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss a mobile app <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="chapter" data-tile="4" data-label="Automation" data-topic="Technology services">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-flow"/></svg>
+          <p class="eyebrow"><span>Software &amp; AI products</span><b>05 / 06</b></p>
+          <h2>Let recurring tasks run themselves.</h2>
+          <p class="lede">We turn repeated steps into workflows that run on their own, with people stepping in only where judgement is needed.</p>
+          <ul class="points"><li>Forms, approvals and reminders</li><li>Scheduled reports</li><li>Connections between the tools you already use</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss automation <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+
+        <article class="chapter" data-tile="5" data-label="AI guidance" data-topic="Software and AI products">
+          <svg class="chapter-icon" aria-hidden="true"><use href="#i-spark"/></svg>
+          <p class="eyebrow"><span>Software &amp; AI products</span><b>06 / 06</b></p>
+          <h2>AI that finds, summarises and guides.</h2>
+          <p class="lede">Search across your own documents, clear summaries and step-by-step guidance, with sources shown and a person always in charge.</p>
+          <ul class="points"><li>Search across your documents</li><li>Summaries that show their sources</li><li>Guidance for learners and staff</li></ul>
+          <a class="link-cta" href="#contact" data-open-brief>Discuss AI for your team <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </article>
+      </div>
+
+      <p class="scroll-cue" aria-hidden="true"><span></span>Scroll or select a service</p>
+    </div>
+  </div>
+
+  <!-- ============ MARQUEE ============ -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Study resources</span><span>Practice materials</span><span>Assessment tools</span><span>Web applications</span><span>Mobile applications</span><span>Workflow automation</span><span>AI-assisted search</span><span>Summarisation</span><span>Guidance</span>
+      <span>Study resources</span><span>Practice materials</span><span>Assessment tools</span><span>Web applications</span><span>Mobile applications</span><span>Workflow automation</span><span>AI-assisted search</span><span>Summarisation</span><span>Guidance</span>
+    </div>
+  </div>
+
+  <!-- ============ PREVIEWS ============ -->
+  <section id="previews" class="previews" aria-labelledby="previews-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="kicker">Previews</p>
+        <h2 id="previews-title">Try the ideas for yourself.</h2>
+        <p>Three small sketches of how we approach learning, AI and automation. They are illustrations, not live products, and no real data or AI model is involved.</p>
+      </div>
+
+      <div class="preview-grid">
+        <!-- Practice -->
+        <article class="pcard reveal" id="demo-practice">
+          <header><span class="tag tag-edu">Education technology</span><h3>Practice set</h3></header>
+          <div class="pc-body">
+            <div class="quiz-top"><span id="q-count">Question 1 of 3</span><span class="score" id="q-score">Score 0</span></div>
+            <div class="bar"><i id="q-bar"></i></div>
+            <p class="q-text" id="q-text" aria-live="polite"></p>
+            <div class="q-options" id="q-options"></div>
+            <p class="q-explain" id="q-explain" aria-live="polite"></p>
+            <button type="button" class="button button-ghost" id="q-next" hidden>Next question</button>
+          </div>
+        </article>
+
+        <!-- Ask -->
+        <article class="pcard reveal" id="demo-ask">
+          <header><span class="tag tag-ai">AI-assisted</span><h3>Ask &amp; summarise</h3></header>
+          <div class="pc-body">
+            <p class="mini">Choose a sample request</p>
+            <div class="chips" id="ask-chips">
+              <button type="button" class="chip-btn" data-ask="0">Summarise the meeting notes</button>
+              <button type="button" class="chip-btn" data-ask="1">Where is the refund policy?</button>
+            </div>
+            <div class="ask-out" id="ask-out" aria-live="polite">
+              <p class="ask-empty">The answer appears here, with the sources it came from.</p>
+            </div>
+            <p class="fine">Simulated demo with sample content.</p>
+          </div>
+        </article>
+
+        <!-- Workflow -->
+        <article class="pcard reveal" id="demo-flow">
+          <header><span class="tag tag-sw">Workflow automation</span><h3>A task that runs itself</h3></header>
+          <div class="pc-body">
+            <ol class="flow" aria-label="Example workflow">
+              <li style="--d:0s"><b>1</b><span>Request submitted</span></li>
+              <li style="--d:1.2s"><b>2</b><span>Details checked</span></li>
+              <li style="--d:2.4s"><b>3</b><span>Team notified</span></li>
+              <li style="--d:3.6s"><b>4</b><span>Record updated</span></li>
+            </ol>
+            <p class="fine">The recurring steps run automatically. People handle the exceptions.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AUDIENCE ============ -->
+  <section id="audience" class="audience" aria-labelledby="audience-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="kicker">Who we work with</p>
+        <h2 id="audience-title">Built for people who teach, learn and run things.</h2>
+      </div>
+      <ul class="aud-grid">
+        <li class="reveal"><svg class="aud-ico" aria-hidden="true"><use href="#i-book"/></svg><h3>Schools, coaching centres and educators</h3><p>Study material, practice and assessment that fit the way you already teach.</p></li>
+        <li class="reveal"><svg class="aud-ico" aria-hidden="true"><use href="#i-assess"/></svg><h3>Learners and training teams</h3><p>Self-paced resources and progress tracking for courses, onboarding and upskilling.</p></li>
+        <li class="reveal"><svg class="aud-ico" aria-hidden="true"><use href="#i-flow"/></svg><h3>Growing organisations</h3><p>Web and mobile tools, automation and AI for the work your team repeats every week.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ PROCESS ============ -->
+  <section id="process" class="process" aria-labelledby="process-title">
+    <div class="shell">
+      <div class="section-head reveal">
+        <p class="kicker">How we work</p>
+        <h2 id="process-title">How a project runs with us.</h2>
+      </div>
+      <ol class="steps">
+        <li class="reveal"><span class="step-n">01</span><h3>Listen</h3><p>We start by understanding the task, the people doing it and what success looks like.</p></li>
+        <li class="reveal"><span class="step-n">02</span><h3>Shape</h3><p>You see and click through a prototype before anything is built in full.</p></li>
+        <li class="reveal"><span class="step-n">03</span><h3>Build</h3><p>We build in short stages and review each one with you.</p></li>
+        <li class="reveal"><span class="step-n">04</span><h3>Support</h3><p>We help with launch, training and the improvements that follow.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="shell about-inner">
+      <p class="kicker dark">About Ghaam</p>
+      <div>
+        <h2 id="about-title" class="reveal">Technology starts with a practical problem.</h2>
+        <p class="about-copy reveal">Ghaam Technologies LLP works across education, software and AI. We begin with what a learner, educator or team needs to get done, then choose the simplest technology that does it well.</p>
+        <ul class="principles">
+          <li class="reveal"><h3>Practical first</h3><p>If a feature does not help someone finish a task, it does not ship.</p></li>
+          <li class="reveal"><h3>Plain language</h3><p>Clear explanations, honest estimates and no jargon for its own sake.</p></li>
+          <li class="reveal"><h3>People in charge</h3><p>AI assists, explains and shows its sources. People make the decisions.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="orbit" aria-hidden="true">
+      <i style="--a:0deg"><svg><use href="#i-book"/></svg></i>
+      <i style="--a:60deg"><svg><use href="#i-assess"/></svg></i>
+      <i style="--a:120deg"><svg><use href="#i-code"/></svg></i>
+      <i style="--a:180deg"><svg><use href="#i-phone"/></svg></i>
+      <i style="--a:240deg"><svg><use href="#i-flow"/></svg></i>
+      <i style="--a:300deg"><svg><use href="#i-spark"/></svg></i>
+    </div>
+    <div class="shell contact-inner reveal">
+      <h2 id="contact-title">Tell us what you’re working on.</h2>
+      <p>Describe your goal in a few lines. We’ll turn it into a short brief you can copy or download and share.</p>
+      <button type="button" class="button button-saffron button-lg" id="open-brief" data-open-brief>Prepare an enquiry</button>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="shell footer-inner"><span>Ghaam Technologies LLP <span class="legal-expansion">(Limited Liability Partnership)</span></span><a href="#top">Back to top</a></div>
+</footer>
+
+<dialog id="brief-dialog" aria-labelledby="brief-title">
+  <div class="dialog-head"><h2 id="brief-title">Prepare an enquiry</h2><form method="dialog"><button class="close-dialog" aria-label="Close enquiry" value="cancel">×</button></form></div>
+  <p class="dialog-description">A few lines are enough. Your details stay on this device until you choose to share the brief.</p>
+  <form id="brief-form" novalidate>
+    <label for="topic">I’m interested in</label><select id="topic" name="topic"><option>General enquiry</option><option>Education technology</option><option>Software and AI products</option><option>Technology services</option></select>
+    <label for="sender">Name or organisation</label><input id="sender" name="sender" maxlength="120" autocomplete="organization" placeholder="Optional">
+    <label for="goals">What would you like to achieve?</label><textarea id="goals" name="goals" required rows="4" maxlength="2500" placeholder="Describe your goal, audience or current challenge."></textarea>
+    <div class="dialog-actions"><button class="button button-dark" type="submit">Copy brief</button><button class="button button-outline" id="download-brief" type="button">Download brief</button></div>
+    <p class="form-status" id="brief-status" role="status"></p>
+  </form>
+</dialog>
+</body>
+</html>
