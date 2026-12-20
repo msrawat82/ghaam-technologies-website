@@ -1,0 +1,8 @@
+# Do not list folders, and never serve the mail settings.
+Options -Indexes
+<Files "config.php">
+  Require all denied
+</Files>
+<Files "config.sample.php">
+  Require all denied
+</Files>

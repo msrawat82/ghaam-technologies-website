@@ -259,6 +259,10 @@ input,textarea,select{width:100%;border:1px solid #c9d2e1;border-radius:9px;padd
 textarea{resize:vertical}
 .dialog-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
 .form-status{min-height:1.4em;font-size:14px;color:#4d5971}
+.form-status[data-state="ok"]{color:#14633a;font-weight:600}
+.form-status[data-state="error"]{color:#b3261e;font-weight:600}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#brief-form .button[disabled]{opacity:.6;cursor:progress}
 
 /* ============================================================
    RESPONSIVE

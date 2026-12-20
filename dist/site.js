@@ -416,17 +416,19 @@
   $$('a[href="#top"]').forEach((a) => a.addEventListener('click', (e) => { e.preventDefault(); resetSite(); }));
 
   /* ============================================================
-     ENQUIRY BRIEF DIALOG (unchanged behaviour from v1)
+     ENQUIRY DIALOG: sends the enquiry to contact.php (emailed to Ghaam); the brief can still be downloaded
      ============================================================ */
   const briefForm = $('#brief-form');
   const topic = $('#topic');
   const goals = $('#goals');
   const briefStatus = $('#brief-status');
+  const sendBtn = $('#send-brief');
+  function say(text, state) { briefStatus.textContent = text; briefStatus.dataset.state = state || ''; }
   $$('[data-open-brief]').forEach((el) => el.addEventListener('click', (e) => {
     e.preventDefault();
     const owner = el.closest('[data-topic]');
     topic.value = owner ? owner.dataset.topic : 'General enquiry';
-    briefStatus.textContent = '';
+    say('');
     dialog.showModal();
   }));
   goals.addEventListener('input', () => goals.setCustomValidity(''));
@@ -436,14 +438,34 @@
     const data = new FormData(briefForm);
     const name = data.get('sender').trim();
     return ['Enquiry for Ghaam Technologies LLP', '', `Interest: ${data.get('topic')}`,
-      ...(name ? [`From: ${name}`] : []), '', data.get('goals').trim(), ''].join('\n');
+      ...(name ? [`From: ${name}`] : []), `Email: ${data.get('email').trim()}`, '', data.get('goals').trim(), ''].join('\n');
   }
+  const SEND_ERRORS = {
+    email: 'That email address doesn’t look right. Please check it.',
+    goals: 'Please describe your goal in 2,500 characters or fewer.',
+    sender: 'Please shorten the name or organisation.',
+    rate: 'Too many enquiries from this device just now. Please try again later.',
+  };
   briefForm.addEventListener('submit', async (e) => {
     e.preventDefault();
-    const brief = getBrief();
-    if (!brief) return;
-    try { await navigator.clipboard.writeText(brief); briefStatus.textContent = 'Brief copied to your clipboard.'; }
-    catch { briefStatus.textContent = 'Clipboard access is unavailable. You can download the brief instead.'; }
+    if (!getBrief()) return;
+    sendBtn.disabled = true;
+    say('Sending…');
+    try {
+      const res = await fetch('contact.php', { method: 'POST', body: new FormData(briefForm), headers: { Accept: 'application/json' } });
+      const out = await res.json().catch(() => ({}));
+      if (res.ok && out.ok) {
+        say('Thank you. Your enquiry has been sent and we’ll reply by email.', 'ok');
+        briefForm.reset();
+        topic.value = 'General enquiry';
+      } else {
+        say(SEND_ERRORS[out.error] || 'We couldn’t send your enquiry just now. Please download the brief instead and try again later.', 'error');
+      }
+    } catch {
+      say('We couldn’t reach the server. Please check your connection, or download the brief instead.', 'error');
+    } finally {
+      sendBtn.disabled = false;
+    }
   });
   $('#download-brief').addEventListener('click', () => {
     const brief = getBrief();
@@ -452,6 +474,6 @@
     const a = document.createElement('a');
     a.href = url; a.download = 'Ghaam-enquiry.txt'; a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
-    briefStatus.textContent = 'Brief downloaded.';
+    say('Brief downloaded.');
   });
 })();

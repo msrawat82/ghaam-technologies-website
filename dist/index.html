@@ -259,7 +259,7 @@
     </div>
     <div class="shell contact-inner reveal">
       <h2 id="contact-title">Tell us what you’re working on.</h2>
-      <p>Describe your goal in a few lines. We’ll turn it into a short brief you can copy or download and share.</p>
+      <p>Describe your goal in a few lines. We’ll read it and reply by email.</p>
       <button type="button" class="button button-saffron button-lg" id="open-brief" data-open-brief>Prepare an enquiry</button>
     </div>
   </section>
@@ -271,12 +271,14 @@
 
 <dialog id="brief-dialog" aria-labelledby="brief-title">
   <div class="dialog-head"><h2 id="brief-title">Prepare an enquiry</h2><form method="dialog"><button class="close-dialog" aria-label="Close enquiry" value="cancel">×</button></form></div>
-  <p class="dialog-description">A few lines are enough. Your details stay on this device until you choose to share the brief.</p>
+  <p class="dialog-description">A few lines are enough. We’ll use your email only to reply to this enquiry.</p>
   <form id="brief-form" novalidate>
     <label for="topic">I’m interested in</label><select id="topic" name="topic"><option>General enquiry</option><option>Education technology</option><option>Software and AI products</option><option>Technology services</option></select>
     <label for="sender">Name or organisation</label><input id="sender" name="sender" maxlength="120" autocomplete="organization" placeholder="Optional">
+    <label for="email">Email</label><input id="email" name="email" type="email" required maxlength="254" autocomplete="email" placeholder="name@company.com">
     <label for="goals">What would you like to achieve?</label><textarea id="goals" name="goals" required rows="4" maxlength="2500" placeholder="Describe your goal, audience or current challenge."></textarea>
-    <div class="dialog-actions"><button class="button button-dark" type="submit">Copy brief</button><button class="button button-outline" id="download-brief" type="button">Download brief</button></div>
+    <div class="hp" inert><label for="website">Leave this field empty</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+    <div class="dialog-actions"><button class="button button-dark" id="send-brief" type="submit">Send enquiry</button><button class="button button-outline" id="download-brief" type="button">Download brief</button></div>
     <p class="form-status" id="brief-status" role="status"></p>
   </form>
 </dialog>

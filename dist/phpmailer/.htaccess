@@ -1,0 +1,2 @@
+# The PHP files here are only loaded by contact.php; never serve them directly.
+Require all denied
