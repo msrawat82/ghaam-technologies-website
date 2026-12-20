@@ -1,7 +1,7 @@
 # Ghaam website v2: test report
 
 **Date:** 18 December 2026
-**Build tested:** `dist/` (Graphite hub finish)
+**Build tested:** the site files, then in `dist/` (Graphite hub finish); they now sit at the project root
 **How it was tested:** automated runs in headless Google Chrome 159, driven over the DevTools protocol. Screens tested were 1280×800 desktop, 375×812 mobile (touch, 4× CPU slowdown), reduced motion, and JavaScript switched off. The code was also reviewed by hand.
 
 **Result:** 58 of 58 checks pass after the fixes listed below. The browser console showed no errors, no network failures and no content security policy violations.
@@ -44,7 +44,7 @@ These frame rates come from headless Chrome, so treat them as indicative. A real
 - **No data leaves the page.** The enquiry is copied or downloaded on the visitor's device, and nothing is sent to a server.
 - **No third-party code.** There are no scripts, fonts, trackers or embeds from other sites.
 - **Typed text is never rendered as HTML.** I tested this with `<img src=x onerror=…>` in the form. The only `innerHTML` uses are fixed text written into the code.
-- **Local preview server.** It listens on 127.0.0.1 only and serves only the `dist` folder.
+- **Local preview server.** It listens on 127.0.0.1 only and served the site folder (then `dist`).
 - **Added in this round:** a content security policy that allows only the site's own files, with no plugins and no outside form targets. Also a referrer policy, so other sites see only the domain, not the full page address.
 - **For the live host (to set as response headers):**
 

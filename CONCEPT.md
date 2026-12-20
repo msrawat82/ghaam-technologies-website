@@ -53,7 +53,7 @@ Each chapter's link opens the enquiry brief with the right topic pre-selected ("
 
 ## 5. How the hub is built
 
-Pure CSS 3D transforms driven by one `requestAnimationFrame` loop in `dist/site.js`. No libraries, no build step, same as the existing site.
+Pure CSS 3D transforms driven by one `requestAnimationFrame` loop in `site.js`. No libraries, no build step, same as the existing site.
 
 - Scroll position gives a number from 0 (overview) to 6. Clicks and keys scroll to the matching position. The hub is drawn 1.5x larger wherever the screen has room.
 - Each view has a weight that is 1 on its plateau and fades to 0 either side. Weights always add up to 1, so the hub pose and the text cross-fade smoothly.
@@ -65,16 +65,15 @@ Pure CSS 3D transforms driven by one `requestAnimationFrame` loop in `dist/site.
 - **Real content**: product names, screenshots, any customers or results. I did not invent any numbers, clients or testimonials.
 - **Contact method**: the dialog currently copies or downloads a brief. A real contact form needs a service to receive it, or a mailto / WhatsApp link.
 - **Optional next steps**: a dedicated Education page, a case-study template, a blog or resources area, Hindi / regional-language toggle, analytics.
-- **Hosting**: static files in `dist/`, so any static host works.
+- **Hosting**: the site files sit at the repository root. The page itself is static; the enquiry form needs PHP (see CONTACT-FORM.md).
 
 ## 7. Files
 
 ```
 Ghaam-Website-v2/
   Open Website.command   double-click to preview at http://127.0.0.1:8766/
-  dist/
-    index.html  styles.css  site.js
-    assets/  (logo, light logo, favicons)
+  index.html  styles.css  site.js  contact.php
+  phpmailer/  assets/  (logo, light logo, favicons)
 ```
 
 The original site in `Ghaam-Website/` is untouched.

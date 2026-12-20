@@ -1,6 +1,6 @@
 #!/bin/zsh
 
-SITE_DIR="${0:A:h}/dist"
+SITE_DIR="${0:A:h}"
 PORT=8766
 URL="http://127.0.0.1:${PORT}/"
 
