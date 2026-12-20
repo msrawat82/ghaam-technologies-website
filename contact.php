@@ -5,6 +5,8 @@ declare(strict_types=1);
  * Ghaam Technologies: enquiry form handler.
  * Receives the enquiry dialog's POST, validates it and emails it through SMTP with PHPMailer.
  * Mail settings live in config.php (copy config.sample.php); never commit that file.
+ * The file is looked for one folder ABOVE this one first (outside public_html, so it can never be
+ * fetched from a browser), then next to this script as a fallback.
  */
 
 use PHPMailer\PHPMailer\PHPMailer;
@@ -102,8 +104,16 @@ if ($goals === '' || mb_strlen($goals) > 2500) respond(422, ['ok' => false, 'err
 $ip = (string) ($_SERVER['REMOTE_ADDR'] ?? 'unknown');
 if (!within_rate_limit($ip)) respond(429, ['ok' => false, 'error' => 'rate']);
 
-$config = @include __DIR__ . '/config.php';
-if (!is_array($config) || ($config['smtp_password'] ?? '') === '') {
+$config = null;
+foreach ([__DIR__ . '/../config.php', __DIR__ . '/config.php'] as $configFile) {
+    if (!is_file($configFile)) continue;
+    $candidate = @include $configFile;
+    if (is_array($candidate) && ($candidate['smtp_password'] ?? '') !== '') {
+        $config = $candidate;
+        break;
+    }
+}
+if ($config === null) {
     error_log('ghaam contact.php: config.php is missing or has no smtp_password');
     respond(500, ['ok' => false, 'error' => 'config']);
 }
